@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://commissaryfinder.github.io/Commissary-Finder/sitemap.xml
